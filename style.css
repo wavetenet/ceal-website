@@ -2,3 +2,5 @@
  h1,h2,h3,h4,h5,h6{font-family:Archivo,Arial,sans-serif;font-weight:400;}
 
 .homepage-photo{display:block;width:100%;object-fit:cover;height:auto}.tile-photo{aspect-ratio:4/3}.hero.homepage-photo{aspect-ratio:16/7}@media(max-width:760px){.hero.homepage-photo{aspect-ratio:4/3}}
+
+.page-photo{display:block;width:100%;max-width:1100px;height:auto;margin:32px 0 8px}.photo-note{font-size:.8rem;margin:0 0 24px}.page-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1100px}.page-photo-pair img{width:100%;height:auto;display:block}@media(max-width:760px){.page-photo-pair{grid-template-columns:1fr}}
