@@ -6,3 +6,5 @@
 .page-photo{display:block;width:100%;max-width:1100px;height:auto;margin:32px 0 8px}.photo-note{font-size:.8rem;margin:0 0 24px}.page-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1100px}.page-photo-pair img{width:100%;height:auto;display:block}@media(max-width:760px){.page-photo-pair{grid-template-columns:1fr}}
 
 .dictionary-entry{margin:0 0 2rem;font-size:1rem;line-height:1.5}.dictionary-entry p{margin:0 0 .2rem}.dictionary-word{font-family:Archivo,Arial,sans-serif;font-size:1.2rem}.dictionary-pronunciation em{margin-left:.5rem}
+
+.event-programme{max-width:1100px}.event-listing{border-top:1px solid currentColor;padding:1.25rem 0}.event-listing h3{margin:.25rem 0 .5rem}.event-listing p{margin:.35rem 0}.event-date,.event-note{font-size:.9rem}.event-note{font-style:italic}
