@@ -8,3 +8,5 @@
 .dictionary-entry{margin:0 0 2rem;font-size:1rem;line-height:1.5}.dictionary-entry p{margin:0 0 .2rem}.dictionary-word{font-family:Archivo,Arial,sans-serif;font-size:1.2rem}.dictionary-pronunciation em{margin-left:.5rem}
 
 .event-programme{max-width:1100px}.event-listing{border-top:1px solid currentColor;padding:1.25rem 0}.event-listing h3{margin:.25rem 0 .5rem}.event-listing p{margin:.35rem 0}.event-date,.event-note{font-size:.9rem}.event-note{font-style:italic}
+
+.launch-announcement{margin:1.5rem 0 2rem;max-width:850px}.launch-announcement h2{font-size:1.25rem;margin:0 0 .5rem}.launch-announcement p{margin:0}
